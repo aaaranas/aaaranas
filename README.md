@@ -29,7 +29,7 @@ Six stops, one passenger from each.
 
 A digital camera that lives in the browser. It has 37 film looks, each tested to be visibly distinct, and photos stay on your device unless you sign in to sync.
 
-`Next.js` `TypeScript` `IndexedDB` `Canvas` `Supabase` · [Source](https://github.com/aaaranas/pitik)
+`Next.js` `TypeScript` `IndexedDB` `Canvas` `Supabase` · [Live](https://pitik-ta.vercel.app) · [Source](https://github.com/aaaranas/pitik)
 
 <a href="https://github.com/aaaranas/frag-avenue"><img src="assets/stop-2-frag-avenue.svg" width="100%" alt="Stop 2: Frag Avenue, explainable fragrance analytics"></a>
 
