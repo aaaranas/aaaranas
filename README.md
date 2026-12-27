@@ -2,7 +2,7 @@
 <a href="https://andre-milan-aranas.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.svg">
-    <img src="assets/hero-day.svg" width="100%" alt="Andre Milan Arañas, software developer, BS Computer Science at UP Cebu. A jeepney on route 12K, Lahug to Production, drives through Cebu with five passengers aboard.">
+    <img src="assets/hero-day.svg" width="100%" alt="Andre Milan Arañas, software developer, BS Computer Science at UP Cebu. A jeepney on route 12K, Lahug to Production, drives through Cebu with six passengers aboard.">
   </picture>
 </a>
 </p>
@@ -23,7 +23,7 @@ At FlyRank I build interfaces for AI workflows in React and Next.js: streaming o
 
 ## The route
 
-Five stops, one passenger from each.
+Six stops, one passenger from each.
 
 <a href="https://github.com/aaaranas/pitik"><img src="assets/stop-1-pitik.svg" width="100%" alt="Stop 1: Pitik, a camera and photobooth PWA"></a>
 
@@ -49,19 +49,17 @@ Upload your study-plan PDF, mark what you've passed, and see what you can enroll
 
 `React` `Vite` `Supabase` `React Flow` `pdf.js` · [Live](https://irregskolar.vercel.app) · [Source](https://github.com/aaaranas/irregskolar)
 
-<a href="https://github.com/aaaranas/san-bidet-cebu"><img src="assets/stop-5-san-bidet-cebu.svg" width="100%" alt="Stop 5: San Bidet Cebu, a crowdsourced bidet map"></a>
+<a href="https://github.com/irregulars2027/iskoarena"><img src="assets/stop-5-iskoarena.svg" width="100%" alt="Stop 5: IskoArena, live scores for UP Cebu intramurals"></a>
+
+The live hub for IskoLaro 2026, UP Cebu's five-day intramurals, built by a team of five. Standings are computed from finished matches, never typed in. I owned the media feed, with real-time likes and comments, and worked on the leaderboard, player profiles and match management.
+
+`Next.js` `TypeScript` `tRPC` `Supabase` `React Query` · [Live](https://iskoarena-upc.vercel.app) · [Source](https://github.com/irregulars2027/iskoarena)
+
+<a href="https://github.com/aaaranas/san-bidet-cebu"><img src="assets/stop-6-san-bidet-cebu.svg" width="100%" alt="Stop 6: San Bidet Cebu, a crowdsourced bidet map"></a>
 
 Clean bidets across Cebu, sorted by distance and rated on cleanliness, pressure, accessibility and privacy. Nothing reaches the map until a moderator approves it.
 
 `Flutter` `Dart` `Supabase` `PostgreSQL` · [Live](https://san-bidet-cebu.vercel.app) · [Source](https://github.com/aaaranas/san-bidet-cebu)
-
-## Down the side streets
-
-- **[Cigarette Wrapped](https://github.com/aaaranas/cigarette_wrapped)**: a year-in-review story for smokers that ends on what quitting would give back. Plain JavaScript, no dependencies, nothing leaves your device.
-- **[kathmaxxing](https://github.com/aaaranas/kathmaxxing)**: study notes that show their working, for number bases, algebra and calculus, plus a calculator that keeps exact fractions.
-- **[Winter Arc](https://github.com/aaaranas/winter-arc)**: a workout and macro tracker with a food database seeded with Philippine and Cebu foods.
-- **[andre-portfolio](https://github.com/aaaranas/andre-portfolio)**: the jeepney above, drivable.
-- **[DugOS](https://github.com/aaaranas/DugOS)**: a 32-bit operating system in C and NASM that boots through GRUB 2. Team project for CMSC 125.
 
 ## Trip log
 
